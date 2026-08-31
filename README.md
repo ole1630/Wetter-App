@@ -1,4 +1,4 @@
-🌤️ Wetter-App
+##🌤️ Wetter-App
 
 Eine moderne und übersichtliche Wetter-App, mit der aktuelle Wetterdaten und eine Wettervorhersage für verschiedene Orte angezeigt werden können. Die Wetterdaten werden über die OpenWeatherMap API abgerufen und anschließend übersichtlich in der Web-App dargestellt.
 
