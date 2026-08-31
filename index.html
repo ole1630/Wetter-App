@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wetter-App | Kingeaglegamer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Wetter-App -->
+    <main class="container">
+
+        <div class="wrapper">
+
+            <!-- Linker Bereich -->
+            <section class="img_section">
+
+                <div class="default_info">
+
+                    <h2 class="default_day">Montag</h2>
+
+                    <span class="default_date">
+                        31. August 2026
+                    </span>
+
+                    <div class="icons">
+
+                        <img
+                            src="https://openweathermap.org/img/wn/10d@4x.png"
+                            alt="Wetter"
+                        >
+
+                        <h2 class="weather_temp">
+                            --°C
+                        </h2>
+
+                        <h3 class="cloudtxt">
+                            Wetter wird geladen...
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Rechter Bereich -->
+            <section class="content_section">
+
+                <!-- Suche -->
+                <form>
+
+                    <input
+                        type="text"
+                        placeholder="Ort suchen"
+                        class="input_field"
+                        aria-label="Ort suchen"
+                        autocomplete="off"
+                    >
+
+                    <button
+                        type="submit"
+                        class="btn_search"
+                    >
+                        Suchen
+                    </button>
+
+                </form>
+
+
+                <!-- Wetterinformationen -->
+                <div class="day_info">
+
+                    <!-- Ort -->
+                    <div class="content">
+                        <p class="title">ORT</p>
+                        <span class="value">Köln</span>
+                    </div>
+
+
+                    <!-- Temperatur -->
+                    <div class="content">
+                        <p class="title">TEMPERATUR</p>
+                        <span class="value">--°C</span>
+                    </div>
+
+
+                    <!-- Gefühlte Temperatur -->
+                    <div class="content">
+                        <p class="title">GEFÜHLT</p>
+                        <span class="value">--°C</span>
+                    </div>
+
+
+                    <!-- Luftfeuchtigkeit -->
+                    <div class="content">
+                        <p class="title">LUFTFEUCHTIGKEIT</p>
+                        <span class="value">--%</span>
+                    </div>
+
+
+                    <!-- Luftdruck -->
+                    <div class="content">
+                        <p class="title">LUFTDRUCK</p>
+                        <span class="value">-- hPa</span>
+                    </div>
+
+
+                    <!-- Wind -->
+                    <div class="content">
+                        <p class="title">WIND</p>
+                        <span class="value">-- km/h</span>
+                    </div>
+
+
+                    <!-- Windböen -->
+                    <div class="content">
+                        <p class="title">WINDBÖEN</p>
+                        <span class="value">-- km/h</span>
+                    </div>
+
+
+                    <!-- Windrichtung -->
+                    <div class="content">
+                        <p class="title">WINDRICHTUNG</p>
+                        <span class="value">--</span>
+                    </div>
+
+
+                    <!-- Bewölkung -->
+                    <div class="content">
+                        <p class="title">BEWÖLKUNG</p>
+                        <span class="value">--%</span>
+                    </div>
+
+
+                    <!-- Sichtweite -->
+                    <div class="content">
+                        <p class="title">SICHTWEITE</p>
+                        <span class="value">-- km</span>
+                    </div>
+
+
+                    <!-- Mindesttemperatur -->
+                    <div class="content">
+                        <p class="title">MIN. TEMPERATUR</p>
+                        <span class="value">--°C</span>
+                    </div>
+
+
+                    <!-- Höchsttemperatur -->
+                    <div class="content">
+                        <p class="title">MAX. TEMPERATUR</p>
+                        <span class="value">--°C</span>
+                    </div>
+
+
+                    <!-- Sonnenaufgang -->
+                    <div class="content">
+                        <p class="title">SONNENAUFGANG</p>
+                        <span class="value">--:--</span>
+                    </div>
+
+
+                    <!-- Sonnenuntergang -->
+                    <div class="content">
+                        <p class="title">SONNENUNTERGANG</p>
+                        <span class="value">--:--</span>
+                    </div>
+
+
+                    <!-- Breitengrad -->
+                    <div class="content">
+                        <p class="title">BREITENGRAD</p>
+                        <span class="value">--</span>
+                    </div>
+
+
+                    <!-- Längengrad -->
+                    <div class="content">
+                        <p class="title">LÄNGENGRAD</p>
+                        <span class="value">--</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Wettervorhersage -->
+                <div class="list_content">
+
+                    <ul>
+                        <!--
+                            Die nächsten Tage werden
+                            automatisch mit JavaScript eingefügt.
+                        -->
+                    </ul>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © 2026 <strong>Kingeaglegamer</strong>
+            – Alle Rechte vorbehalten.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
