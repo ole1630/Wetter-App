@@ -1,227 +1,279 @@
 🌤️ Wetter-App
 
-Eine moderne und übersichtliche Wetter-App, mit der aktuelle Wetterdaten und eine Wettervorhersage für verschiedene Orte angezeigt werden können.
-
-Die Wetterdaten werden über die OpenWeatherMap API abgerufen und anschließend übersichtlich in der Web-App dargestellt.
+Eine moderne und übersichtliche Wetter-App, mit der aktuelle Wetterdaten und eine Wettervorhersage für verschiedene Orte angezeigt werden können. Die Wetterdaten werden über die OpenWeatherMap API abgerufen und anschließend übersichtlich in der Web-App dargestellt.
 
 ✨ Funktionen
-🔎 Suche nach Städten und Orten
-🌡️ Aktuelle Temperatur
-🤗 Gefühlte Temperatur
-💧 Luftfeuchtigkeit
-📊 Luftdruck
-🌬️ Windgeschwindigkeit
-💨 Windböen
-🧭 Windrichtung
-☁️ Bewölkung
-👁️ Sichtweite
-🔻 Mindesttemperatur
-🔺 Höchsttemperatur
-🌅 Sonnenaufgang
-🌇 Sonnenuntergang
-📍 Breitengrad und Längengrad
-📅 Anzeige des aktuellen Datums
-🌦️ Wettervorhersage für die kommenden Tage
-🇩🇪 Deutsche Wetterbeschreibungen
-⚠️ Fehlerbehandlung bei ungültigen Orten
-📱 Responsive Design
+
+🔎 **Ortssuche** – Beliebige Städte und Länder suchen
+🌡️ **Aktuelle Temperatur** – Temperatur in °C
+🤗 **Gefühlte Temperatur** – Wie die Temperatur sich anfühlt
+💧 **Luftfeuchtigkeit** – In Prozent
+📊 **Luftdruck** – In hPa
+🌬️ **Windgeschwindigkeit** – In km/h
+💨 **Windböen** – Maximale Windgeschwindigkeit in km/h
+🧭 **Windrichtung** – Automatisch berechnet (N, NO, O, SO, S, SW, W, NW)
+☁️ **Bewölkung** – In Prozent
+👁️ **Sichtweite** – In km
+🔻 **Mindesttemperatur** – Min. Tagestemperatur
+🔺 **Höchsttemperatur** – Max. Tagestemperatur
+🌅 **Sonnenaufgang & Sonnenuntergang** – Mit automatischer Zeitzonen-Anpassung
+📍 **Geografische Koordinaten** – Breitengrad und Längengrad (bis 4 Dezimalstellen)
+📅 **Aktuelles Datum & Wochentag** – Automatisch aktualisiert
+🌦️ **Wettervorhersage** – Für die nächsten 4 Tage
+🇩🇪 **Deutsche Wetterbeschreibungen** – Alle Wettertexte im Deutschen
+⚠️ **Fehlerbehandlung** – Bei ungültigen Orten und Netzwerkfehlern
+📱 **Responsive Design** – Optimiert für Desktop, Tablet und Smartphone
+
 🛠️ Technologien
 
-Für das Projekt wurden folgende Technologien verwendet:
+- **HTML5** – Semantische Struktur
+- **CSS3** – Modernes Layout mit CSS Grid und Media Queries
+- **JavaScript (ES6+)** – Async/Await, Event Listener, DOM-Manipulation
+- **Fetch API** – Abrufen der Wetterdaten
+- **OpenWeatherMap API** – Aktuelle Wetterdaten und Vorhersage
+- **Google Fonts (Poppins, Ruda)** – Moderne Schriftarten
 
-HTML5 – Struktur der Webseite
-CSS3 – Gestaltung und Layout
-JavaScript – Logik und API-Anbindung
-Fetch API – Abrufen der Wetterdaten
-OpenWeatherMap API – Wetterdaten und Wettersymbole
 📁 Projektstruktur
-Wetter-App/
+
+```
+wetter-app/
 │
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+├── index.html          # HTML-Struktur
+├── style.css           # Styling und Layout
+├── script.js           # JavaScript-Logik
+├── img/
+│   └── bg.jpg          # Hintergrundbild für linken Bereich
+└── README.md           # Diese Datei
+```
 
-🚀 Installation
-Repository klonen
-git clone https://github.com/DEIN-BENUTZERNAME/DEIN-REPOSITORY.git
+🚀 Installation & Setup
 
+**1. Repository klonen:**
+```bash
+git clone https://github.com/ole1630/wetter-app.git
+cd wetter-app
+```
 
-Anschließend in den Projektordner wechseln:
+**2. API-Key beschaffen:**
+- Gehe zu [OpenWeatherMap](https://openweathermap.org/api)
+- Registriere dich kostenlos
+- Kopiere deinen API-Key
 
-cd Wetter-App
-
-🔑 OpenWeatherMap API
-
-Die App benötigt einen API-Key von OpenWeatherMap.
-
-In der Datei script.js wird der API-Key festgelegt:
-
+**3. API-Key eintragen:**
+Öffne `script.js` und ersetze den Platzhalter:
+```javascript
 const API = "DEIN_API_KEY";
+```
 
+⚠️ **Sicherheitshinweis:** Der API-Key wird aktuell öffentlich im Code gespeichert. Für Produktionsumgebungen sollte eine Backend-Lösung oder ein API-Proxy verwendet werden.
 
-Ersetze DEIN_API_KEY durch deinen eigenen API-Key.
+**4. App starten:**
+- Öffne `index.html` direkt im Browser, oder
+- Verwende einen lokalen Server (z.B. Live Server in VS Code)
 
-⚠️ Wichtig: Ein API-Key sollte nicht öffentlich in einem GitHub-Repository gespeichert werden. Für ein öffentliches Projekt empfiehlt sich eine sichere Backend-Lösung oder ein API-Proxy.
+🎯 Verwendung
 
-▶️ Anwendung starten
+**Beim Start:**
+- Die App lädt automatisch die Wetterdaten für **Köln**
 
-Da es sich um eine einfache HTML-, CSS- und JavaScript-Anwendung handelt, kann die App direkt über index.html geöffnet werden.
+**Ortssuche:**
+1. Gib einen Ort oder ein Land im Suchfeld ein
+2. Klicke "Suchen" oder drücke Enter
+3. Die Wetterdaten werden geladen und angezeigt
 
-Alternativ kann ein lokaler Entwicklungsserver verwendet werden, beispielsweise Live Server in Visual Studio Code.
+**Beispiele für gültige Eingaben:**
+- Berlin
+- Hamburg
+- München
+- Amsterdam
+- London
+- Paris
+- New York
+- Tokyo
+- Sydney
 
-🔍 Verwendung
+🌡️ Angezeigte Wetterinformationen
 
-Beim Start der Anwendung wird standardmäßig Köln als Stadt geladen.
+Die App zeigt folgende detaillierte Informationen an:
 
-Über das Suchfeld kann anschließend nach einem anderen Ort gesucht werden.
+| Anzeige | Beschreibung |
+|---------|-------------|
+| 📍 ORT | Name des Standorts |
+| 🌡️ TEMPERATUR | Aktuelle Temperatur in °C |
+| 🤗 GEFÜHLT | Gefühlte Temperatur in °C |
+| 💧 LUFTFEUCHTIGKEIT | Luftfeuchtigkeit in Prozent |
+| 📊 LUFTDRUCK | Luftdruck in hPa |
+| 🌬️ WIND | Windgeschwindigkeit in km/h |
+| 💨 WINDBÖEN | Windböen in km/h (oder `--` falls nicht verfügbar) |
+| 🧭 WINDRICHTUNG | Richtung: Nord, Nordost, Ost, usw. |
+| ☁️ BEWÖLKUNG | Bewölkung in Prozent |
+| 👁️ SICHTWEITE | Sichtweite in km |
+| 🔻 MIN. TEMPERATUR | Minimale Tagestemperatur |
+| 🔺 MAX. TEMPERATUR | Maximale Tagestemperatur |
+| 🌅 SONNENAUFGANG | Zeitpunkt in lokaler Zeit (HH:MM) |
+| 🌇 SONNENUNTERGANG | Zeitpunkt in lokaler Zeit (HH:MM) |
+| 🌐 BREITENGRAD | Geografischer Breitengrad (bis 4 Dezimalstellen) |
+| 🌐 LÄNGENGRAD | Geografischer Längengrad (bis 4 Dezimalstellen) |
 
-Beispiele:
-
-Berlin
-Hamburg
-München
-Amsterdam
-London
-Paris
-New York
-
-
-Nach der Suche werden die aktuellen Wetterdaten des angegebenen Ortes geladen.
-
-🌡️ Wetterinformationen
-
-Die Anwendung zeigt zahlreiche Informationen zum aktuellen Wetter an:
-
-Anzeige	Beschreibung
-📍 Ort	Name des Standorts
-🌡️ Temperatur	Aktuelle Temperatur in °C
-🤗 Gefühlt	Gefühlte Temperatur
-💧 Luftfeuchtigkeit	Luftfeuchtigkeit in Prozent
-📊 Luftdruck	Luftdruck in hPa
-🌬️ Wind	Windgeschwindigkeit in km/h
-💨 Windböen	Windböen in km/h
-🧭 Windrichtung	Richtung des Windes
-☁️ Bewölkung	Bewölkung in Prozent
-👁️ Sichtweite	Sichtweite in km
-🔻 Min. Temperatur	Minimale Temperatur
-🔺 Max. Temperatur	Maximale Temperatur
-🌅 Sonnenaufgang	Zeitpunkt des Sonnenaufgangs
-🌇 Sonnenuntergang	Zeitpunkt des Sonnenuntergangs
-🌐 Breitengrad	Geografischer Breitengrad
-🌐 Längengrad	Geografischer Längengrad
 🌦️ Wettervorhersage
 
-Neben den aktuellen Wetterdaten zeigt die App eine Wettervorhersage für die kommenden Tage.
+Die App zeigt eine **4-Tage-Vorhersage** mit:
+- 📅 Wochentag (Abkürzung: Mo, Di, Mi, etc.)
+- 🌤️ Wettersymbol von OpenWeatherMap
+- 🌡️ Durchschnittstemperatur in °C
 
-Für die einzelnen Tage werden angezeigt:
+**Interaktion:** Fahre mit der Maus über einen Tag, um ihn hervorzuheben.
 
-📅 Wochentag
-🌤️ Wettersymbol
-🌡️ Temperatur
-☁️ Wetterbeschreibung
 🇩🇪 Deutsche Wetterbeschreibungen
 
-Die englischen Wetterbeschreibungen der API werden in der Anwendung ins Deutsche übersetzt.
+Die API liefert englische Beschreibungen. Die App übersetzt diese automatisch ins Deutsche:
 
-Beispiele:
+| Englisch | Deutsch |
+|----------|---------|
+| clear sky | Klarer Himmel |
+| few clouds | Wenige Wolken |
+| scattered clouds | Aufgelockerte Bewölkung |
+| broken clouds | Stark bewölkt |
+| overcast clouds | Bedeckte Wolken |
+| light rain | Leichter Regen |
+| moderate rain | Mäßiger Regen |
+| heavy intensity rain | Starker Regen |
+| snow | Schneefall |
+| thunderstorm | Gewitter |
+| mist / fog | Nebel |
+| ... | (und viele weitere) |
 
-clear sky       → Klarer Himmel
-few clouds      → Wenige Wolken
-light rain      → Leichter Regen
-moderate rain   → Mäßiger Regen
-heavy rain      → Starker Regen
-snow            → Schneefall
-thunderstorm    → Gewitter
-mist            → Nebel
-fog             → Nebel
+Die vollständige Übersetzungstabelle befindet sich in `script.js` (Array `weatherTranslations`).
 
-🌬️ Windrichtung
+🧭 Windrichtung-Berechnung
 
-Die Windrichtung wird anhand des Windwinkels automatisch berechnet.
+Die Windrichtung wird aus dem **Windwinkel (Grad)** automatisch berechnet:
+```
+0°   → Nord
+45°  → Nordost
+90°  → Ost
+135° → Südost
+180° → Süd
+225° → Südwest
+270° → West
+315° → Nordwest
+```
 
-Mögliche Richtungen:
+🌅 Zeitzonen-Anpassung
 
-Nord
-Nordost
-Ost
-Südost
-Süd
-Südwest
-West
-Nordwest
-
-🌅 Sonnenaufgang und Sonnenuntergang
-
-Die Zeiten für Sonnenaufgang und Sonnenuntergang werden anhand der von der API gelieferten Daten und Zeitzone des jeweiligen Standorts berechnet.
+Sonnenaufgang und Sonnenuntergang werden basierend auf der **lokalen Zeitzone des Ortes** berechnet:
+```javascript
+function formatTime(timestamp, timezone) {
+    const date = new Date((timestamp + timezone) * 1000);
+    return date.toISOString().substring(11, 16); // HH:MM
+}
+```
 
 ⚠️ Fehlerbehandlung
 
-Wenn ein eingegebener Ort nicht gefunden werden kann, wird eine Fehlermeldung angezeigt.
-
-Beispiel:
-
+**Ungültiger Ort:**
+```
 ⚠️ Der Ort wurde nicht gefunden.
+```
 
-
-Bei Problemen mit der Verbindung zur Wetter-API erscheint:
-
+**Netzwerkfehler oder API-Fehler:**
+```
 ⚠️ Die Wetterdaten konnten nicht geladen werden.
+```
 
-🎨 Benutzeroberfläche
+**Leeres Suchfeld:**
+```
+Bitte gib einen Ort oder ein Land ein.
+```
 
-Die Anwendung ist in zwei Hauptbereiche aufgeteilt:
+🎨 Benutzeroberfläche & Layout
 
-Linker Bereich
+Die App ist in zwei Hauptbereiche aufgeteilt:
 
-Hier werden die wichtigsten Wetterinformationen angezeigt:
+**Linker Bereich (40%)** – `img_section`
+- Hintergrundbild mit blauem Gradient-Overlay
+- Aktueller Wochentag
+- Aktuelles Datum (z.B. "31. August 2026")
+- Großes Wetter-Symbol (4x Größe von OpenWeatherMap)
+- Aktuelle Temperatur (große Schrift)
+- Wetterbeschreibung
 
-aktueller Wochentag
-aktuelles Datum
-Wetter-Symbol
-Temperatur
-Wetterbeschreibung
-Rechter Bereich
+**Rechter Bereich (60%)** – `content_section`
+- 🔎 Suchfeld mit "Suchen"-Button
+- 📋 Detaillierte Wetterinformationen (scrollbar)
+- 🌦️ 4-Tage-Vorhersage mit interaktiven Hover-Effekten
 
-Hier befinden sich:
+**Responsive Design:**
+- **Desktop (> 700px):** Zwei-spaltig (Grid-Layout)
+- **Tablet/Handy (≤ 700px):** Ein-spaltig (übereinander)
+- **Kleine Smartphones (≤ 400px):** Kompakte Schriftgrößen und Abstände
 
-🔎 Suchfeld
-🌡️ detaillierte Wetterinformationen
-🌦️ Wettervorhersage
-📱 Responsive Design
+💻 Technische Details
 
-Die Wetter-App wurde so entwickelt, dass sie auf verschiedenen Bildschirmgrößen verwendet werden kann.
+**DOM-Manipulation:**
+```javascript
+// Elemente selektieren
+const dayEl = document.querySelector(".default_day");
+const inputEl = document.querySelector(".input_field");
+const dayInfoEl = document.querySelector(".day_info");
 
-Unterstützt werden unter anderem:
+// Inhalt aktualisieren
+dayInfoEl.innerHTML = rightSideContent(result);
+```
 
-💻 Desktop
-💻 Laptop
-📱 Smartphone
-📲 Tablet
-🔮 Geplante Erweiterungen
+**Async/Await für API-Anfragen:**
+```javascript
+async function findLocation(name) {
+    try {
+        const response = await fetch(API_URL);
+        const result = await response.json();
+        // Daten verarbeiten
+    } catch (error) {
+        showError("Die Wetterdaten konnten nicht geladen werden.");
+    }
+}
+```
 
-Für zukünftige Versionen könnten folgende Funktionen ergänzt werden:
+**Event Listener:**
+```javascript
+btnEl.addEventListener("click", (e) => {
+    e.preventDefault();
+    const search = inputEl.value.trim();
+    if (search !== "") {
+        findLocation(search);
+    }
+});
+```
 
-📍 Automatische Standorterkennung
-⭐ Favoriten für Städte
-🌙 Dark Mode
-🌡️ Umschaltung zwischen °C und °F
-📊 Wetterdiagramme
-🌧️ Regenwahrscheinlichkeit
-☀️ Detailliertere Wettervorhersage
-🕐 Verbesserte Zeitzonen-Unterstützung
-🔐 Sichere API-Key-Verwaltung
-📱 Weitere Verbesserungen für mobile Geräte
-👨‍💻 Autor
+**Zwei API-Calls:**
+1. **Weather API** – Aktuelle Wetterdaten:
+   ```
+   https://api.openweathermap.org/data/2.5/weather?q={city}&appid={key}&units=metric
+   ```
 
-Kingeaglegamer
+2. **Forecast API** – 5-Tage-Vorhersage:
+   ```
+   https://api.openweathermap.org/data/2.5/forecast?lat={lat}&lon={lon}&appid={key}&units=metric
+   ```
 
-Entwickelt mit:
+🔮 Mögliche Erweiterungen
 
-HTML5
-CSS3
-JavaScript
-OpenWeatherMap API
+- 📍 Automatische Standorterkennung (Geolocation API)
+- ⭐ Favoriten speichern (LocalStorage)
+- 🌙 Dark/Light Mode Toggle
+- 🌡️ Umschaltung zwischen °C und °F
+- 📊 Wetterdiagramme und Statistiken
+- 🧭 Mehr Details zur Windrichtung (Windrose visualisieren)
+- 🔐 Backend-API für sichere Key-Verwaltung
+- 🕐 Verbesserte Zeitzonen-Unterstützung
+- 📱 Progressive Web App (PWA) Features
 
+📝 Lizenz
 
-⭐ Wenn dir das Projekt gefällt, kannst du dem Repository gerne einen Star geben!
+Dieses Projekt wurde von **Kingeaglegamer** entwickelt.
+
+⭐ Wenn dir das Projekt gefällt, geben Sie dem Repository gerne einen Star!
+
+---
+
+**Entwickelt mit HTML5 · CSS3 · JavaScript · OpenWeatherMap API**
