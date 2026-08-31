@@ -4,7 +4,7 @@ Eine moderne und übersichtliche Wetter-App, mit der aktuelle Wetterdaten und ei
 
 ## Preview
 
-Du kannst die App hier live ansehen: https://ole1630.github.io/wetter-app/
+Du kannst die App hier live ansehen: https://ole1630.github.io/Wetter-App/
 
 ![Wetter-App](https://img.shields.io/badge/Version-1.0.0-blueviolet?style=flat-square)
 ![Sprachen](https://img.shields.io/badge/HTML-CSS-JavaScript-blue?style=flat-square)
